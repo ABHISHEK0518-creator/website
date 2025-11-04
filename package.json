@@ -1,0 +1,10 @@
+{
+  "name": "hp-prototype",
+  "version": "0.1.0",
+  "description": "Animated promotional prototype for HP (static)",
+  "scripts": {
+    "start": "npx serve . -l 8000"
+  },
+  "author": "",
+  "license": "MIT"
+}

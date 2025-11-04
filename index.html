@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>HP — Built for Progress</title>
+    <meta name="description" content="HP — Innovation, sustainability and reliability. A promotional prototype." />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Playfair+Display:wght@700;800;900&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <!-- GSAP + ScrollTrigger (CDN) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#">
+          <!-- simple text-logo -->
+          <svg width="120" height="36" viewBox="0 0 120 36" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+            <rect width="120" height="36" rx="6" fill="#0A66C2" />
+            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Inter, Roboto, sans-serif" font-weight="700" font-size="16" fill="#fff">HP</text>
+          </svg>
+        </a>
+        <nav class="nav">
+          <a href="#why">Why HP</a>
+          <a href="#products">Products</a>
+          <a href="#stats">Impact</a>
+          <a href="#contact" class="btn-link">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-bg" aria-hidden></div>
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1 class="hero-title">Built for progress. Built for people.</h1>
+            <p class="hero-sub">HP powers innovation across business and life — sustainable design, enterprise reliability, and people-first solutions that grow companies faster.</p>
+            <div class="hero-ctas">
+              <a class="cta primary" href="#products">Discover our solutions</a>
+              <a class="cta ghost" href="#why">Why HP</a>
+            </div>
+            <!-- Logo Carousel -->
+            <div class="logo-carousel">
+              <div class="logo-track">
+                <div class="logo-item"><img src="assets/img/logos/microsoft.png" alt="Microsoft" /></div>
+                <div class="logo-item"><img src="assets/img/logos/ibm.png" alt="IBM" /></div>
+                <div class="logo-item"><img src="assets/img/logos/intel.png" alt="Intel" /></div>
+                <div class="logo-item"><img src="assets/img/logos/redhat.png" alt="Red Hat" /></div>
+                <div class="logo-item"><img src="assets/img/logos/veeam.png" alt="Veeam" /></div>
+                <div class="logo-item"><img src="assets/img/logos/dcx.png" alt="DCX" /></div>
+                <!-- Duplicate for seamless loop -->
+                <div class="logo-item"><img src="assets/img/logos/microsoft.png" alt="Microsoft" /></div>
+                <div class="logo-item"><img src="assets/img/logos/ibm.png" alt="IBM" /></div>
+                <div class="logo-item"><img src="assets/img/logos/intel.png" alt="Intel" /></div>
+                <div class="logo-item"><img src="assets/img/logos/redhat.png" alt="Red Hat" /></div>
+                <div class="logo-item"><img src="assets/img/logos/veeam.png" alt="Veeam" /></div>
+                <div class="logo-item"><img src="assets/img/logos/dcx.png" alt="DCX" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden>
+            <img src="assets/img/slider/2.jpg" alt="HP Device" class="hero-image">
+          </div>
+        </div>
+      </section>
+
+      <section id="why" class="why container">
+        <h2>Why HP stands apart</h2>
+        <p class="lead">We combine deep engineering with sustainability and enterprise-grade support to deliver measurable growth.</p>
+        <div class="features">
+          <article class="card">
+            <div class="icon icon-rocket">💡</div>
+            <h3>Innovation</h3>
+            <p>Cutting-edge R&D that pushes performance and lowers total cost of ownership.</p>
+          </article>
+          <article class="card">
+            <div class="icon icon-earth">♻️</div>
+            <h3>Sustainability</h3>
+            <p>Designs and supply chains that reduce carbon and boost reputation with customers.</p>
+          </article>
+          <article class="card">
+            <div class="icon icon-shield">�️</div>
+            <h3>Reliability</h3>
+            <p>Enterprise SLAs, global support and proven deployments across industries.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="products" class="products">
+        <div class="container">
+          <h2>Solutions that accelerate growth</h2>
+          <div class="product-grid">
+            <div class="product-card">
+              <div class="product-icon">💻</div>
+              <h4>Hybrid Work Platforms</h4>
+              <p>Secure, performant devices and services for the modern distributed workforce.</p>
+            </div>
+            <div class="product-card">
+              <div class="product-icon">🖨️</div>
+              <h4>Printing & Services</h4>
+              <p>End-to-end managed services that cut cost and improve uptime.</p>
+            </div>
+            <div class="product-card">
+              <div class="product-icon">🏢</div>
+              <h4>Enterprise Solutions</h4>
+              <p>Custom integrations and support for complex environments.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="stats" class="stats container">
+        <h2>Verified impact</h2>
+        <div class="stats-grid">
+          <div class="stat">
+            <div class="num" data-target="500">0</div>
+            <span class="plus">+</span>
+            <div class="label">Company Clients</div>
+          </div>
+          <div class="stat">
+            <div class="num" data-target="10000">0</div>
+            <span class="plus">+</span>
+            <div class="label">Products Delivered</div>
+          </div>
+          <div class="stat">
+            <div class="num" data-target="35">0</div>
+            <span class="plus">+</span>
+            <div class="label">Years Industry Experience</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>© <span id="year"></span> HP — Prototype. All rights reserved.</small>
+      </div>
+    </footer>
+
+  </body>
+</html>
